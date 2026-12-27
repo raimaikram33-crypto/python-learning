@@ -45,7 +45,7 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="page-glow"></div>
 <div class="wrap">
 <header class="topbar">
-<div class="brand"><div class="brand-icon">N</div><div><div class="brand-name">__BUSINESS_NAME__</div><div class="brand-sub">__TAGLINE__</div></div></div>
+<div class="brand"><div class="brand-icon">__INITIAL__</div><div><div class="brand-name">__BUSINESS_NAME__</div><div class="brand-sub">__TAGLINE__</div></div></div>
 <div class="top-right"><span class="nav-label">__BUSINESS_TYPE__ support</span><div class="demo-pill"><i class="live-dot"></i> DEMO EXPERIENCE</div></div>
 </header>
 <section class="hero">
@@ -56,7 +56,7 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <section class="catalogue">__PRODUCT_CARDS__</section>
 <section class="workspace" id="support">
 <div class="chat-card">
-<div class="chat-header"><div class="agent-ident"><div class="agent-avatar">N</div><div class="agent-name"><strong>__BUSINESS_NAME__ Assistant</strong><span>Customer support assistant</span></div></div><div class="online"><i class="live-dot"></i> Available now</div></div>
+<div class="chat-header"><div class="agent-ident"><div class="agent-avatar">__INITIAL__</div><div class="agent-name"><strong>__BUSINESS_NAME__ Assistant</strong><span>Customer support assistant</span></div></div><div class="online"><i class="live-dot"></i> Available now</div></div>
 <div class="messages" id="messages" aria-live="polite"><div class="welcome" id="welcome"><div class="welcome-symbol">✦</div><h2>What can we help you with?</h2><p>Ask us about products, pricing, delivery timelines or returns. If a question needs a person, we'll tell you.</p><div class="suggestions"><button data-q="What products do you sell?">Browse products</button><button data-q="How long does delivery take?">Delivery times</button><button data-q="What is your return policy?">Returns policy</button></div></div></div>
 <div class="composer"><div class="entry"><textarea id="question" rows="1" placeholder="Type your question here…" aria-label="Your message"></textarea><button class="send" id="send" aria-label="Send message">➤</button></div><p class="hint">For your safety, never share passwords, OTPs or full card details.</p></div>
 </div>
@@ -72,8 +72,8 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <script>
 const messagesEl=document.getElementById('messages'),input=document.getElementById('question'),sendBtn=document.getElementById('send');
 let history=[];
-function addMessage(role,text){const welcome=document.getElementById('welcome');if(welcome)welcome.remove();const row=document.createElement('div');row.className='msg '+role;const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent=role==='user'?'YOU':'N';const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;row.append(avatar,bubble);messagesEl.append(row);messagesEl.scrollTop=messagesEl.scrollHeight;}
-async function sendMessage(text){const question=(text??input.value).trim();if(!question||sendBtn.disabled)return;addMessage('user',question);input.value='';input.style.height='auto';sendBtn.disabled=true;const typing=document.createElement('div');typing.className='typing';typing.textContent='NovaStore is preparing a reply…';messagesEl.append(typing);messagesEl.scrollTop=messagesEl.scrollHeight;
+function addMessage(role,text){const welcome=document.getElementById('welcome');if(welcome)welcome.remove();const row=document.createElement('div');row.className='msg '+role;const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent=role==='user'?'YOU':'__INITIAL__';const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;row.append(avatar,bubble);messagesEl.append(row);messagesEl.scrollTop=messagesEl.scrollHeight;}
+async function sendMessage(text){const question=(text??input.value).trim();if(!question||sendBtn.disabled)return;addMessage('user',question);input.value='';input.style.height='auto';sendBtn.disabled=true;const typing=document.createElement('div');typing.className='typing';typing.textContent='__BUSINESS_NAME__ is preparing a reply…';messagesEl.append(typing);messagesEl.scrollTop=messagesEl.scrollHeight;
 try{const response=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,history})});const data=await response.json();if(!response.ok)throw new Error(data.error||'The request could not be completed.');typing.remove();addMessage('assistant',data.answer);history.push({role:'user',content:question},{role:'assistant',content:data.answer});history=history.slice(-8);}
 catch(error){typing.remove();addMessage('assistant',error.message+' Please check that the local AI service is running.');}
 finally{sendBtn.disabled=false;input.focus();}}
@@ -100,6 +100,7 @@ def render_page():
     page = PAGE
     for token, value in {
         "__BUSINESS_NAME__": escape(config["business_name"]),
+        "__INITIAL__": escape(config["business_name"][:1].upper()),
         "__TAGLINE__": escape(config["tagline"]),
         "__BUSINESS_TYPE__": escape(config["business_type"]),
         "__DELIVERY_POLICY__": escape(config["delivery_policy"]),
