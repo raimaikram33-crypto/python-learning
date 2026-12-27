@@ -33,7 +33,7 @@ For every item the assistant may discuss:
 
 ## Approval before launch
 - Business owner checks every product, price and policy.
-- Run the test cases in `TEST_PLAN.md`.
+- Run the automated tests in `tests/` and complete the walkthrough in `DEMO_RUNBOOK.md`.
 - Confirm the escalation contact works.
 - Confirm privacy notice and retention approach.
 - Obtain written approval of the demo and customer-facing wording.
