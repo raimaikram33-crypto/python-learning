@@ -1,48 +1,34 @@
-# First-Customer Prospecting Playbook
+# Prospecting playbook — first customer-support assistant
 
-## Objective
-Book qualified demonstrations with online businesses that repeatedly answer pre-purchase questions. The first goal is a conversation and a tailored demo—not an unapproved promise to install a production system.
+## Best-fit initial prospects
+Prioritize independent online stores and service businesses that receive repeated pre-sale questions and have a clear public catalogue or FAQ:
+- Electronics and accessories retailers
+- Fashion and footwear stores
+- Beauty and skincare shops
+- Home and lifestyle stores
+- Small online brands with active public social pages
 
-## Ideal first-customer profile
-Prioritize a business when at least three of these are visible:
-- It sells products online.
-- It has a public product catalogue with multiple items or variants.
-- It publishes delivery, exchange, return or warranty policies.
-- Customers can contact it through a public business channel.
-- Its products create recurring questions about size, compatibility, ingredients, features, availability or delivery.
-- The owner or a small team appears to manage customer enquiries directly.
+## Qualification signals
+A prospect is worth researching when at least two are visible:
+- Product/service catalogue with repeated attributes or options
+- Public comments asking about price, availability, delivery or returns
+- FAQ or policy information that can be approved and structured
+- A visible contact channel for customer questions
+- Signs the business is actively selling online
 
-## Niches to research first
-1. Fashion and modest-wear stores
-2. Beauty and skincare shops
-3. Phone accessories and electronics retailers
-4. Home décor and lifestyle stores
-5. Gift and personalized-product stores
-
-Start with one niche for the first outreach batch so the demo language can be tailored consistently.
-
-## Lead qualification score
-Give one point for each visible fit signal above. Research the business using public information only.
-- 5–6: high-priority prospect
-- 3–4: possible fit
-- 0–2: do not spend time personalizing yet
-
-A score is a research aid, not a claim that the business has a support problem.
+## Disqualifiers for the first pilot
+- No verifiable business identity or official contact channel
+- Live order/payment actions are the main requirement
+- Sensitive/high-stakes advice is the primary use case
+- No one can approve the knowledge base or handle escalations
 
 ## Research record
-Use `LEAD_TRACKER_TEMPLATE.csv`. Record only business-level public details and the public contact channel. Do not collect private personal contact details or scrape private accounts.
+Record business name, official website/social URL, category, public evidence of repeated questions, official contact route, fit rationale, personalized opening observation, research date and outreach status.
 
-## Outreach sequence
-- Day 1: send one short, personalized message through the business's listed channel.
-- Day 4 or 5: send one polite follow-up if there is no reply.
-- After a reply: ask permission for a short demo and use the discovery questions in `OUTREACH_TEMPLATES.md`.
-- If they decline or ask not to be contacted: mark do-not-contact and stop.
-
-## Before showing the demo
-- Use a clearly fictional or owner-approved sample profile.
-- Run the demo locally and confirm Ollama is available.
-- Use only test questions; never enter a real customer's personal or order information.
-- Explain that live integrations and public deployment are not included in the current prototype.
-
-## Do not make these claims
-Do not say the agent checks live inventory, tracks orders, processes refunds, creates tickets, sends follow-up emails, or is already installed on a public website. Do not promise guaranteed savings, sales, accuracy, uptime or a launch date.
+## Outreach rules
+- Contact only through public business contact channels.
+- Personalize each message and respect opt-outs.
+- Do not scrape private data or send bulk spam.
+- Do not claim an existing client, public deployment, live integrations or guaranteed savings.
+- Mark a prospect qualified only after confirming the criteria above.
+- Ask permission before booking a demo or collecting non-public business information.
