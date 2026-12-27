@@ -1,0 +1,35 @@
+BUSINESS: NovaStore
+BUSINESS TYPE: Online electronics store
+NOTE: This is fictional sample information for demonstration.
+
+PRODUCTS
+
+Wireless Headphones
+Price: $35
+Features: Bluetooth connectivity, rechargeable battery, comfortable design.
+
+Smart Watch
+Price: $50
+Features: Fitness tracking, notifications, multiple activity modes.
+
+Wireless Mouse
+Price: $15
+Features: Wireless connection, ergonomic design, portable.
+
+DELIVERY POLICY
+Delivery usually takes 3-5 business days.
+Delivery charges depend on the destination. Ask the customer for their destination before quoting a delivery charge.
+
+RETURN POLICY
+Customers can request a return within 7 days of receiving an eligible product.
+Products must be in their original condition.
+If eligibility is unclear, refer the customer to human support.
+
+CUSTOMER SUPPORT
+For order-specific questions, payment issues, complaints, or complicated requests, refer the customer to a human support representative.
+Do not claim to check an order because this demo has no order-system connection.
+
+PRIVACY AND LEAD QUALIFICATION
+Ask only for information needed to respond to the enquiry.
+Never request passwords, one-time codes, full payment card numbers, or sensitive identity documents.
+If a customer wants a follow-up, ask for their preferred contact method and contact detail, and explain that a human team member will follow up.
