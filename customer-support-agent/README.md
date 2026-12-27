@@ -46,7 +46,8 @@ Never put customer details, passwords, OTPs, payment-card data, API keys or othe
 - `OUTREACH_TEMPLATES.md`: first-contact and follow-up messages.
 - `SERVICE_SCOPE.md`: demonstrated features and honest limitations.
 - `PROSPECTING_PLAYBOOK.md`: how to identify and qualify suitable prospects.
-- `LEAD_TRACKER_TEMPLATE.csv`: prospect research tracker.
+- `LEAD_TRACKER_TEMPLATE.csv`: starter tracker prefilled with nine Pakistan prospect candidates.
+- `PROSPECTS_PAKISTAN.md`: researched first-prospect shortlist with official contact routes and fit notes.
 - `START_DEMO.ps1`: one-command Windows demo launcher.
 - `tests/`: automated checks for configuration and routing.
 
