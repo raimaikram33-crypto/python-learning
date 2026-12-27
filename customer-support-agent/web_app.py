@@ -46,7 +46,7 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="wrap">
 <header class="topbar">
 <div class="brand"><div class="brand-icon">N</div><div><div class="brand-name">__BUSINESS_NAME__</div><div class="brand-sub">__TAGLINE__</div></div></div>
-<div class="top-right"><span class="nav-label">Product support</span><div class="demo-pill"><i class="live-dot"></i> DEMO EXPERIENCE</div></div>
+<div class="top-right"><span class="nav-label">__BUSINESS_TYPE__ support</span><div class="demo-pill"><i class="live-dot"></i> DEMO EXPERIENCE</div></div>
 </header>
 <section class="hero">
 <div><div class="eyebrow">A better way to get help</div><h1>Good support.<br><em>Without the wait.</em></h1><p class="hero-copy">Explore our everyday tech essentials, get quick answers about your purchase, and find the information you need — all in one place.</p><div class="hero-actions"><a class="primary-link" href="#support">Chat with our assistant <span>↗</span></a><span class="microcopy">Helpful answers, grounded in store information.</span></div></div>
@@ -61,13 +61,13 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="composer"><div class="entry"><textarea id="question" rows="1" placeholder="Type your question here…" aria-label="Your message"></textarea><button class="send" id="send" aria-label="Send message">➤</button></div><p class="hint">For your safety, never share passwords, OTPs or full card details.</p></div>
 </div>
 <aside class="info-card"><h3>We're here to help</h3><p class="info-intro">Get the basics at a glance. For order-specific matters, this demo assistant will direct you to human support.</p>
-<div class="info-row"><div class="info-icon">⌁</div><div><strong>Delivery information</strong><span>Usually 3–5 business days. Charges depend on destination.</span></div></div>
-<div class="info-row"><div class="info-icon">↺</div><div><strong>Returns</strong><span>Eligible items can be requested for return within 7 days of receipt.</span></div></div>
-<div class="info-row"><div class="info-icon">◎</div><div><strong>Human assistance</strong><span>Order, payment and complaint questions need a support representative.</span></div></div>
+<div class="info-row"><div class="info-icon">⌁</div><div><strong>Delivery information</strong><span>__DELIVERY_POLICY__</span></div></div>
+<div class="info-row"><div class="info-icon">↺</div><div><strong>Returns</strong><span>__RETURN_POLICY__</span></div></div>
+<div class="info-row"><div class="info-icon">◎</div><div><strong>Human assistance</strong><span>__SUPPORT_POLICY__</span></div></div>
 <div class="privacy-note"><strong>Your privacy matters</strong>NovaStore will never ask you for your password, OTP or full payment-card number.</div>
 </aside>
 </section>
-<footer><span>© __BUSINESS_NAME__ · Configurable support demo</span><span>Local AI support prototype · No real orders or payments</span></footer>
+<footer><span>© __BUSINESS_NAME__ · Customer support</span><span>Support assistant demonstration</span></footer>
 </div>
 <script>
 const messagesEl=document.getElementById('messages'),input=document.getElementById('question'),sendBtn=document.getElementById('send');
@@ -101,6 +101,10 @@ def render_page():
     for token, value in {
         "__BUSINESS_NAME__": escape(config["business_name"]),
         "__TAGLINE__": escape(config["tagline"]),
+        "__BUSINESS_TYPE__": escape(config["business_type"]),
+        "__DELIVERY_POLICY__": escape(config["delivery_policy"]),
+        "__RETURN_POLICY__": escape(config["return_policy"]),
+        "__SUPPORT_POLICY__": escape(config["support_policy"]),
         "__PRODUCT_CARDS__": "".join(cards)
     }.items():
         page = page.replace(token, value)
