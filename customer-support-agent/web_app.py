@@ -49,10 +49,10 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="top-right"><span class="nav-label">__BUSINESS_TYPE__ support</span><div class="demo-pill"><i class="live-dot"></i> DEMO EXPERIENCE</div></div>
 </header>
 <section class="hero">
-<div><div class="eyebrow">A better way to get help</div><h1>Good support.<br><em>Without the wait.</em></h1><p class="hero-copy">Explore our everyday tech essentials, get quick answers about your purchase, and find the information you need — all in one place.</p><div class="hero-actions"><a class="primary-link" href="#support">Chat with our assistant <span>↗</span></a><span class="microcopy">Helpful answers, grounded in store information.</span></div></div>
+<div><div class="eyebrow">A better way to get help</div><h1>Good support.<br><em>Without the wait.</em></h1><p class="hero-copy">Explore products and services, get quick answers about your purchase, and find the information you need — all in one place.</p><div class="hero-actions"><a class="primary-link" href="#support">Chat with our assistant <span>↗</span></a><span class="microcopy">Helpful answers, grounded in approved business information.</span></div></div>
 <div class="hero-art"><div class="art-orb"></div><div class="art-kicker">__BUSINESS_NAME__ CUSTOMER CARE</div><div class="art-title">Here when you need a hand.</div><div class="mini-panel"><div class="mini-icon">✦</div><div class="mini-text"><strong>Product questions</strong><span>Clear details, quick answers</span></div><span class="mini-check">✓</span></div><div class="mini-panel"><div class="mini-icon">⌁</div><div class="mini-text"><strong>Delivery & returns</strong><span>Find the policy information</span></div><span class="mini-check">✓</span></div></div>
 </section>
-<div class="section-head"><h2>Explore the collection</h2><p>Three essentials. Straightforward pricing.</p></div>
+<div class="section-head"><h2>Explore the collection</h2><p>Browse products and get clear information.</p></div>
 <section class="catalogue">__PRODUCT_CARDS__</section>
 <section class="workspace" id="support">
 <div class="chat-card">
@@ -64,7 +64,7 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="info-row"><div class="info-icon">⌁</div><div><strong>Delivery information</strong><span>__DELIVERY_POLICY__</span></div></div>
 <div class="info-row"><div class="info-icon">↺</div><div><strong>Returns</strong><span>__RETURN_POLICY__</span></div></div>
 <div class="info-row"><div class="info-icon">◎</div><div><strong>Human assistance</strong><span>__SUPPORT_POLICY__</span></div></div>
-<div class="privacy-note"><strong>Your privacy matters</strong>NovaStore will never ask you for your password, OTP or full payment-card number.</div>
+<div class="privacy-note"><strong>Your privacy matters</strong>The assistant will never ask for passwords, one-time codes or full payment-card numbers.</div>
 </aside>
 </section>
 <footer><span>© __BUSINESS_NAME__ · Customer support</span><span>Support assistant demonstration</span></footer>
