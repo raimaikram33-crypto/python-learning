@@ -38,6 +38,8 @@ This remains a local demo. It is not connected to live inventory, orders, CRM, p
 - `DEMO_RUNBOOK.md`: setup and honest five-minute demo walkthrough.
 - `OUTREACH_TEMPLATES.md`: first-contact messages, follow-up and qualification questions.
 - `SERVICE_SCOPE.md`: what the prototype demonstrates and what must be scoped before a live launch.
+- `PROSPECTING_PLAYBOOK.md`: how to identify and qualify suitable first prospects.
+- `LEAD_TRACKER_TEMPLATE.csv`: a simple business-level lead tracker.
 - `tests/`: automated checks for configuration, routing and storefront rendering.
 
 ## Automated checks
