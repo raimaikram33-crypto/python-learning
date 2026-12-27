@@ -1,58 +1,33 @@
-# NovaStore Customer Support Agent
+# Configurable AI Customer Support Agent
 
-A local-first AI customer-support demo powered by Ollama and Qwen 2.5.
+A local-first customer-support demo powered by Ollama and Qwen 2.5. One codebase can be adapted to different businesses by editing a single business profile.
 
 ## Features
-- Answers product and policy questions using the approved business guide in `knowledge.txt`.
+- Business name, type, tagline, currency, products, prices and policies are read from `business_config.json`.
+- The terminal and browser use the same validated configuration and answer-routing logic.
+- Answers are grounded in the configured business information.
+- Ambiguous product-price questions trigger clarification rather than a guess.
+- Order, payment, complaint and sensitive-credential requests are directed to human support.
 - Uses a local Qwen 2.5 model through Ollama; no paid AI API key is required.
-- Asks customers to clarify which product they mean when a price question is ambiguous.
-- Does not guess stock levels or other information missing from the business guide.
-- Routes order, payment, complaint and sensitive-credential requests to a human-support message.
-- Includes both a terminal version and a browser-based chat interface.
 
 ## Requirements
 - Python 3.10 or newer
-- Ollama for local AI responses
-- Download the Ollama model once:
+- Ollama
+- Download the model once: `ollama pull qwen2.5:7b`
 
-```powershell
-ollama pull qwen2.5:7b
-```
+## Run
+1. Keep Ollama running in one PowerShell window: `ollama run qwen2.5:7b`.
+2. In another PowerShell window, run either `python app.py` for terminal chat or `python web_app.py` for the browser interface.
+3. Open `http://127.0.0.1:8000` for the browser interface.
 
-## Run the terminal version
-Open PowerShell in this folder:
+## Configure for a business
+Edit `business_config.json`:
+- `business_name`, `business_type`, and `tagline`
+- `currency`
+- Product `name`, `price`, `category`, and `features`
+- `delivery_policy`, `return_policy`, `support_policy`, and `privacy_policy`
 
-```powershell
-python app.py
-```
+The browser storefront and AI reference guide both use this same file. Keep all prices and policies approved and accurate. Never put customer details, passwords, OTPs, payment-card data, API keys or other secrets in this file.
 
-## Run the browser version
-1. Keep Ollama running. If needed, open a separate PowerShell window and run:
-
-```powershell
-ollama run qwen2.5:7b
-```
-
-2. Open another PowerShell window in this folder and run:
-
-```powershell
-python web_app.py
-```
-
-3. Open this address in your browser:
-
-```
-http://127.0.0.1:8000
-```
-
-4. To stop the web server, return to its PowerShell window and press `Ctrl+C`.
-
-## Customize the demo business
-Edit `knowledge.txt` with the business's verified product details, prices and policies. Do not add customer passwords, OTPs, payment-card data or other secrets.
-
-## Important limitations
-- NovaStore is fictional sample data.
-- This is a local demonstration, not a production deployment.
-- It is not connected to a real store catalogue, stock system, CRM, order database, payment provider, email inbox or human-support ticketing system.
-- The browser server binds to `127.0.0.1` so it is only available on this computer by default.
-- Before serving real customers, the project needs authentication, deployment security, privacy controls, persistent conversation storage, monitoring, rate limits, a real human handoff integration and client-specific testing.
+## Limitations before real client use
+This remains a local demo. It is not connected to live inventory, orders, CRM, payments, email or a human-support ticketing system. The browser server binds to `127.0.0.1` and is not publicly deployed. Before real customer use, add authentication, deployment security, privacy controls, persistent conversations, monitoring, rate limits and a real human-handoff integration. Validate each client's profile and escalation rules before launch.
