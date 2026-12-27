@@ -1,42 +1,25 @@
-# Client Onboarding Checklist
+# Client onboarding checklist
 
-Use this checklist before configuring a business. The business owner must approve all facts and customer-facing policies.
+Use this checklist before configuring a business. Never request passwords, OTPs, full card numbers, identity documents or customer lists.
 
-## Business identity
-- Business name and business type
-- Short tagline and preferred brand wording
-- Website and the pages customers should be directed to
-- Countries and languages served
-- Human support contact method and staffed hours
+## Business details
+- [ ] Approved public business name and business type
+- [ ] Brand tagline and preferred currency
+- [ ] Official website and approved support contact
+- [ ] Products/services, exact names, descriptions, prices and categories
+- [ ] Which details are public and safe for the assistant to share
 
-## Products and services
-For every item the assistant may discuss:
-- Exact public product/service name
-- Current approved price and currency
-- Short description and key features
-- Variants and important exclusions
-- Whether stock information is available (if not connected, the assistant must say it cannot verify stock)
+## Policies and boundaries
+- [ ] Delivery coverage, time estimates and charges
+- [ ] Returns, exchanges, cancellations and warranty wording
+- [ ] Business hours and human-support availability
+- [ ] Topics the assistant must always hand to a person
+- [ ] Approved response for unavailable or uncertain information
+- [ ] Privacy notice and data-retention requirements
 
-## Policies
-- Delivery regions, estimated timeframes and charges
-- Returns, exchanges, refunds and eligibility
-- Warranty information
-- Payment methods (informational only unless an approved integration exists)
-- Escalation rules and questions that must go to a person
-
-## Safety and privacy
-- Never provide passwords, OTPs, full card numbers or identity documents to the assistant.
-- Do not upload customer lists, order exports or private customer conversations for a basic setup.
-- Collect only the minimum contact details needed for an explicitly requested follow-up.
-- Confirm the business has permission to use all supplied text, logos and images.
-- Agree who receives escalations and how quickly they are monitored.
-
-## Approval before launch
-- Business owner checks every product, price and policy.
-- Run the automated tests in `tests/` and complete the walkthrough in `DEMO_RUNBOOK.md`.
-- Confirm the escalation contact works.
-- Confirm privacy notice and retention approach.
-- Obtain written approval of the demo and customer-facing wording.
-
-## Current prototype boundary
-The present project is a local demo. It has no live order, payment, stock, CRM, email or ticketing connection. Do not put it on a real customer-facing website until hosting, access control, privacy, monitoring, rate limiting and a verified human handoff have been implemented and tested.
+## Client approval
+- [ ] Client reviewed every product, price and policy
+- [ ] Client tested common questions and edge cases
+- [ ] Client approved demo wording and escalation message
+- [ ] Client understands the demo has no order, inventory, payment or ticketing integration
+- [ ] Written scope, delivery criteria and support responsibilities agreed before live deployment
