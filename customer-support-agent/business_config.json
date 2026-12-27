@@ -1,0 +1,30 @@
+{
+  "business_name": "NovaStore",
+  "business_type": "Online electronics store",
+  "tagline": "Electronics · Everyday, elevated",
+  "currency": "$",
+  "products": [
+    {
+      "name": "Wireless Headphones",
+      "price": "35",
+      "category": "Audio",
+      "features": "Bluetooth connectivity, rechargeable battery, comfortable design."
+    },
+    {
+      "name": "Smart Watch",
+      "price": "50",
+      "category": "Wearables",
+      "features": "Fitness tracking, notifications, multiple activity modes."
+    },
+    {
+      "name": "Wireless Mouse",
+      "price": "15",
+      "category": "Accessories",
+      "features": "Wireless connection, ergonomic design, portable."
+    }
+  ],
+  "delivery_policy": "Delivery usually takes 3-5 business days. Delivery charges depend on the destination. Ask the customer for their destination before quoting a delivery charge.",
+  "return_policy": "Customers can request a return within 7 days of receiving an eligible product. Products must be in their original condition. If eligibility is unclear, refer the customer to human support.",
+  "support_policy": "For order-specific questions, payment issues, complaints, or complicated requests, refer the customer to a human support representative. This demo has no order-system connection.",
+  "privacy_policy": "Ask only for information needed to respond to the enquiry. Never request passwords, one-time codes, full payment card numbers, or sensitive identity documents."
+}
