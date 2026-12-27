@@ -1,5 +1,6 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 import json
 import urllib.error
 
@@ -88,8 +89,13 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        if self.path in ("/", "/index.html"):
+        route = urlsplit(self.path).path
+        if route in ("/", "/index.html"):
             self._send(200, PAGE, "text/html; charset=utf-8")
+        elif route == "/favicon.ico":
+            self.send_response(204)
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.end_headers()
         else:
             self._send(404, {"error": "Not found."})
 
