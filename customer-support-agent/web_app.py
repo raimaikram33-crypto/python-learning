@@ -1,15 +1,11 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
+from html import escape
 import json
 import urllib.error
 
-from app import (
-    load_knowledge,
-    needs_human,
-    needs_product_clarification,
-    ask_local_model,
-)
+from app import load_business_config, answer_question
 
 HOST = "127.0.0.1"
 PORT = 8000
@@ -21,7 +17,7 @@ PAGE = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d18">
-<title>NovaStore — Support, made simple</title>
+<title>__BUSINESS_NAME__ — Support, made simple</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{color-scheme:dark;--bg:#080d18;--surface:#101827;--surface2:#141f31;--line:#253349;--text:#f4f7fc;--muted:#9aa9bd;--blue:#8bb8ff;--mint:#8ce0c5;--lav:#b9a7ff}
@@ -49,22 +45,18 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="page-glow"></div>
 <div class="wrap">
 <header class="topbar">
-<div class="brand"><div class="brand-icon">N</div><div><div class="brand-name">NOVASTORE</div><div class="brand-sub">Electronics · Everyday, elevated</div></div></div>
+<div class="brand"><div class="brand-icon">N</div><div><div class="brand-name">__BUSINESS_NAME__</div><div class="brand-sub">__TAGLINE__</div></div></div>
 <div class="top-right"><span class="nav-label">Product support</span><div class="demo-pill"><i class="live-dot"></i> DEMO EXPERIENCE</div></div>
 </header>
 <section class="hero">
 <div><div class="eyebrow">A better way to get help</div><h1>Good support.<br><em>Without the wait.</em></h1><p class="hero-copy">Explore our everyday tech essentials, get quick answers about your purchase, and find the information you need — all in one place.</p><div class="hero-actions"><a class="primary-link" href="#support">Chat with our assistant <span>↗</span></a><span class="microcopy">Helpful answers, grounded in store information.</span></div></div>
-<div class="hero-art"><div class="art-orb"></div><div class="art-kicker">NOVASTORE CUSTOMER CARE</div><div class="art-title">Here when you need a hand.</div><div class="mini-panel"><div class="mini-icon">✦</div><div class="mini-text"><strong>Product questions</strong><span>Clear details, quick answers</span></div><span class="mini-check">✓</span></div><div class="mini-panel"><div class="mini-icon">⌁</div><div class="mini-text"><strong>Delivery & returns</strong><span>Find the policy information</span></div><span class="mini-check">✓</span></div></div>
+<div class="hero-art"><div class="art-orb"></div><div class="art-kicker">__BUSINESS_NAME__ CUSTOMER CARE</div><div class="art-title">Here when you need a hand.</div><div class="mini-panel"><div class="mini-icon">✦</div><div class="mini-text"><strong>Product questions</strong><span>Clear details, quick answers</span></div><span class="mini-check">✓</span></div><div class="mini-panel"><div class="mini-icon">⌁</div><div class="mini-text"><strong>Delivery & returns</strong><span>Find the policy information</span></div><span class="mini-check">✓</span></div></div>
 </section>
 <div class="section-head"><h2>Explore the collection</h2><p>Three essentials. Straightforward pricing.</p></div>
-<section class="catalogue">
-<article class="product"><div class="product-top"><div class="product-icon">♫</div><span class="product-type">Audio</span></div><h3>Wireless Headphones</h3><div class="product-bottom"><span class="product-desc">Bluetooth · Rechargeable</span><span class="product-price">$35</span></div></article>
-<article class="product"><div class="product-top"><div class="product-icon">◷</div><span class="product-type">Wearables</span></div><h3>Smart Watch</h3><div class="product-bottom"><span class="product-desc">Fitness · Notifications</span><span class="product-price">$50</span></div></article>
-<article class="product"><div class="product-top"><div class="product-icon">⌖</div><span class="product-type">Accessories</span></div><h3>Wireless Mouse</h3><div class="product-bottom"><span class="product-desc">Wireless · Ergonomic</span><span class="product-price">$15</span></div></article>
-</section>
+<section class="catalogue">__PRODUCT_CARDS__</section>
 <section class="workspace" id="support">
 <div class="chat-card">
-<div class="chat-header"><div class="agent-ident"><div class="agent-avatar">N</div><div class="agent-name"><strong>NovaStore Assistant</strong><span>Customer support assistant</span></div></div><div class="online"><i class="live-dot"></i> Available now</div></div>
+<div class="chat-header"><div class="agent-ident"><div class="agent-avatar">N</div><div class="agent-name"><strong>__BUSINESS_NAME__ Assistant</strong><span>Customer support assistant</span></div></div><div class="online"><i class="live-dot"></i> Available now</div></div>
 <div class="messages" id="messages" aria-live="polite"><div class="welcome" id="welcome"><div class="welcome-symbol">✦</div><h2>What can we help you with?</h2><p>Ask us about products, pricing, delivery timelines or returns. If a question needs a person, we'll tell you.</p><div class="suggestions"><button data-q="What products do you sell?">Browse products</button><button data-q="How long does delivery take?">Delivery times</button><button data-q="What is your return policy?">Returns policy</button></div></div></div>
 <div class="composer"><div class="entry"><textarea id="question" rows="1" placeholder="Type your question here…" aria-label="Your message"></textarea><button class="send" id="send" aria-label="Send message">➤</button></div><p class="hint">For your safety, never share passwords, OTPs or full card details.</p></div>
 </div>
@@ -75,7 +67,7 @@ footer{border-top:1px solid #ffffff12;padding:17px 0 22px;color:#74859c;font-siz
 <div class="privacy-note"><strong>Your privacy matters</strong>NovaStore will never ask you for your password, OTP or full payment-card number.</div>
 </aside>
 </section>
-<footer><span>© NovaStore · Fictional demonstration storefront</span><span>Local AI support prototype · No real orders or payments</span></footer>
+<footer><span>© __BUSINESS_NAME__ · Configurable support demo</span><span>Local AI support prototype · No real orders or payments</span></footer>
 </div>
 <script>
 const messagesEl=document.getElementById('messages'),input=document.getElementById('question'),sendBtn=document.getElementById('send');
@@ -89,6 +81,30 @@ sendBtn.addEventListener('click',()=>sendMessage());input.addEventListener('keyd
 </script>
 </body>
 </html>"""
+
+
+def render_page():
+    config = load_business_config()
+    symbols = ["♫", "◷", "⌖", "✦", "◇", "◎"]
+    cards = []
+    for index, product in enumerate(config["products"]):
+        cards.append(
+            '<article class="product"><div class="product-top">'
+            f'<div class="product-icon">{symbols[index % len(symbols)]}</div>'
+            f'<span class="product-type">{escape(product["category"])}</span></div>'
+            f'<h3>{escape(product["name"])}</h3><div class="product-bottom">'
+            f'<span class="product-desc">{escape(product["features"])}</span>'
+            f'<span class="product-price">{escape(config["currency"])}{escape(product["price"])}</span>'
+            '</div></article>'
+        )
+    page = PAGE
+    for token, value in {
+        "__BUSINESS_NAME__": escape(config["business_name"]),
+        "__TAGLINE__": escape(config["tagline"]),
+        "__PRODUCT_CARDS__": "".join(cards)
+    }.items():
+        page = page.replace(token, value)
+    return page
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -105,7 +121,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         route = urlsplit(self.path).path
         if route in ("/", "/index.html"):
-            self._send(200, PAGE, "text/html; charset=utf-8")
+            self._send(200, render_page(), "text/html; charset=utf-8")
         elif route == "/favicon.ico":
             self.send_response(204)
             self.send_header("Cache-Control", "public, max-age=86400")
@@ -140,19 +156,7 @@ class Handler(BaseHTTPRequestHandler):
                             "content": item["content"][:2000]
                         })
 
-            if needs_human(question):
-                answer = (
-                    "This request needs a human support representative. "
-                    "I can't access orders, payments, or refunds in this demo. "
-                    "Please contact the store's support team for secure assistance."
-                )
-            elif needs_product_clarification(question):
-                answer = (
-                    "Which product would you like the price for: Wireless Headphones, "
-                    "Smart Watch, or Wireless Mouse?"
-                )
-            else:
-                answer = ask_local_model(question, load_knowledge(), history)
+            answer = answer_question(question, history)
 
             self._send(200, {"answer": answer})
         except urllib.error.URLError:
@@ -170,14 +174,14 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     try:
-        load_knowledge()
+        load_business_config()
     except Exception as error:
         print(f"Cannot start: {error}")
         return
 
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     print("=" * 58)
-    print("NOVASTORE WEB CHAT")
+    print(f"{load_business_config()['business_name']} WEB CHAT")
     print(f"Open http://{HOST}:{PORT} in your browser")
     print("Keep Ollama running with model qwen2.5:7b.")
     print("Press Ctrl+C to stop the web server.")
