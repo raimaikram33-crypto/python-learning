@@ -12,8 +12,31 @@ MODEL = "qwen2.5:7b"
 HANDOFF_WORDS = (
     "my order", "where is my order", "track", "tracking", "payment",
     "paid", "refund", "complaint", "damaged", "broken", "cancel my",
-    "change my address", "speak to a person", "human", "representative"
+    "change my address", "speak to a person", "human", "representative",
+    "password", "passcode", "one-time code", "one time code", "otp",
+    "full card number", "identity document"
 )
+
+KNOWN_PRODUCTS = ("wireless headphones", "smart watch", "wireless mouse")
+
+AMBIGUOUS_PRICE_PATTERNS = (
+    r"\\bwhat(?:'s| is) (?:its|their|the) price\\b",
+    r"\\bhow much (?:is it|does it cost|do they cost)\\b",
+    r"\\bwhat does it cost\\b",
+    r"\\bhow much is that\\b",
+    r"\\bwhat is the price\\b",
+    r"\\bprice of it\\b"
+)
+
+
+def needs_product_clarification(question):
+    """Ask which item the customer means instead of guessing a product."""
+    normalized = question.lower()
+    mentions_product = any(product in normalized for product in KNOWN_PRODUCTS)
+    asks_about_price = any(
+        re.search(pattern, normalized) for pattern in AMBIGUOUS_PRICE_PATTERNS
+    )
+    return asks_about_price and not mentions_product
 
 FALLBACK = (
     "I don't have verified information about that in the store guide. "
@@ -111,6 +134,13 @@ def main():
                 "I can't access orders, payments, or refunds in this demo. "
                 "Please contact the store's support team for secure assistance."
             )
+        elif needs_product_clarification(question):
+            answer = (
+                "Which product would you like the price for: Wireless Headphones, "
+                "Smart Watch, or Wireless Mouse?"
+            )
+            history.append({"role": "user", "content": question})
+            history.append({"role": "assistant", "content": answer})
         else:
             try:
                 answer = ask_local_model(question, knowledge, history)
