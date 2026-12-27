@@ -15,10 +15,13 @@ A local-first customer-support demo powered by Ollama and Qwen 2.5. One codebase
 - Ollama
 - Download the model once: `ollama pull qwen2.5:7b`
 
-## Run
-1. Keep Ollama running in one PowerShell window: `ollama run qwen2.5:7b`.
-2. In another PowerShell window, run either `python app.py` for terminal chat or `python web_app.py` for the browser interface.
-3. Open `http://127.0.0.1:8000` for the browser interface.
+## Run the browser demo on Windows
+1. Download or update the project folder from GitHub.
+2. Double-click `START_DEMO.ps1` (or run it from PowerShell).
+3. The script refreshes the Python files, checks syntax, starts Ollama with `qwen2.5:7b`, launches the browser server and opens `http://127.0.0.1:8000`.
+4. Keep the Ollama and Python windows open while demonstrating.
+
+The script preserves an existing `business_config.json`, so a client profile is not overwritten during routine code updates. If you prefer the terminal interface, run `python app.py` after Ollama is running.
 
 ## Configure for a business
 Edit `business_config.json`:
@@ -40,6 +43,7 @@ This remains a local demo. It is not connected to live inventory, orders, CRM, p
 - `SERVICE_SCOPE.md`: what the prototype demonstrates and what must be scoped before a live launch.
 - `PROSPECTING_PLAYBOOK.md`: how to identify and qualify suitable first prospects.
 - `LEAD_TRACKER_TEMPLATE.csv`: a simple business-level lead tracker.
+- `START_DEMO.ps1`: one-click Windows updater and demo launcher.
 - `tests/`: automated checks for configuration, routing and storefront rendering.
 
 ## Automated checks
