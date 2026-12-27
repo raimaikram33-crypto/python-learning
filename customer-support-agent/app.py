@@ -20,12 +20,12 @@ HANDOFF_WORDS = (
 KNOWN_PRODUCTS = ("wireless headphones", "smart watch", "wireless mouse")
 
 AMBIGUOUS_PRICE_PATTERNS = (
-    r"\\bwhat(?:'s| is) (?:its|their|the) price\\b",
-    r"\\bhow much (?:is it|does it cost|do they cost)\\b",
-    r"\\bwhat does it cost\\b",
-    r"\\bhow much is that\\b",
-    r"\\bwhat is the price\\b",
-    r"\\bprice of it\\b"
+    r"\bwhat(?:'s| is) (?:its|their|the) price\b",
+    r"\bhow much (?:is it|does it cost|do they cost)\b",
+    r"\bwhat does it cost\b",
+    r"\bhow much is that\b",
+    r"\bwhat is the price\b",
+    r"\bprice of it\b"
 )
 
 
