@@ -87,8 +87,8 @@ class AgentConfigurationTests(unittest.TestCase):
             app.needs_product_clarification("What is the price of Test Headphones?")
         )
 
-    def test_unknown_product_does_not_match_catalogue(self):
-        self.assertFalse(
+    def test_unknown_product_is_not_assumed_to_be_in_catalogue(self):
+        self.assertTrue(
             app.needs_product_clarification("What is the price of a laptop?")
         )
 
