@@ -1,33 +1,47 @@
 # Researched Lahore prospect shortlist — 27 December 2026
 
-These are **prospects to qualify**, not confirmed buyers. Selection is based on public official-site evidence of an online product catalogue plus FAQs, delivery/returns/order tracking, or customer-support channels. That evidence suggests the assistant's demo topics may be relevant; it does not prove unmet demand or willingness to pay.
+These are prospects to qualify, not confirmed buyers. Selection is based on public official-site evidence of an online product catalogue plus FAQs, delivery/returns/order tracking, or customer-support channels. That evidence suggests possible use cases; it does not prove unmet demand or willingness to pay.
 
-## Highest-priority prospects
+## Outreach status — 27 December 2026
 
-| Priority | Business | Why the demo may fit | Public contact published by business | Official evidence |
-|---|---|---|---|---|
-| 1 | Aasan.pk | Imports skincare, makeup, electronics and mobile accessories; its FAQ covers authenticity, delivery, COD, custom sourcing and warranty. A configurable demo can answer product/policy questions and hand custom orders to staff. | WhatsApp/call: +92 308 6644502; email shown on contact section (verify on site before sending). | https://aasan.pk/ |
-| 2 | Shopping Jin | 5,000+ products, multiple electronics/home/grooming categories, 30-day returns and a detailed FAQ; contact section explicitly lists support call, WhatsApp and email. | help@shoppingjin.pk; +92 311 0412804 (call/WhatsApp). | https://www.shoppingjin.pk/ |
-| 3 | Family Choice Cosmetics | Product catalogue spans fragrance, hair care, skincare, appliances and personal care; site promotes WhatsApp support, tracking, delivery and help. | orders@familychoice.pk; +92 307 4410110. | https://familychoice.pk/ |
-| 4 | Zelvomart | Lahore lifestyle store with seven categories; site explicitly promotes real-person WhatsApp support, FAQs, tracking, shipping and returns. | support@zelvomart.com; WhatsApp +92 300 2026711. | https://www.zelvomart.com/ |
-| 5 | Cozmetica | Lahore-based online beauty store with broad makeup/skincare/haircare catalogue; public FAQ covers returns, delivery, COD and order tracking. | Use the official site's contact page/form; do not guess an email. | https://cozmetica.pk/ |
-| 6 | Lahore Centre | Large electronics/appliance catalogue; official site publishes FAQ, delivery, COD, stock-availability and returns information. | Use official Contact Us page: https://www.lahorecentre.com/pages/contact-us (confirm route before contacting). | https://www.lahorecentre.com/ |
-| 7 | NOWHERE Pakistan | Skincare store with detailed FAQ covering orders, address changes, delivery, returns, refunds, stock and wholesale/retail partnerships. | hello@nowhere.com.pk; 0329 0150375. | https://nowhere.com.pk/pages/faqs |
-| 8 | Cheez Lo | Multi-category online store with catalogue, FAQ, order tracking, shipping, payment and return policy; Lahore address and support contact appear on official homepage. | support@cheezlo.com; +92 300 0906902. | https://cheezlo.com/ |
-| 9 | CyberMart.pk | Multi-category online store; official homepage lists FAQ, contact, returns and nationwide delivery, plus public support contact. | support@cybermart.pk; +92 333 6666679. | https://www.cybermart.pk/ |
+**Eight personalized introductory emails were successfully sent** from the connected Gmail account to the official published addresses below. Each email introduces SupportPilot, links to the public service website, and asks for a brief conversation about the business's existing support workflow. No demo was offered or attached.
 
-## Suggested order for manual qualification
+| Business | Recipient | Status |
+|---|---|---|
+| Shopping Jin | help@shoppingjin.pk | Email sent |
+| Family Choice Cosmetics | orders@familychoice.pk | Email sent |
+| Zelvomart | support@zelvomart.com | Email sent |
+| Cozmetica | connect@cozmetica.pk | Email sent |
+| Lahore Centre | info@lahorecentre.com | Email sent |
+| NOWHERE Pakistan | hello@nowhere.com.pk | Email sent |
+| Cheez Lo | support@cheezlo.com | Email sent |
+| CyberMart.pk | support@cybermart.pk | Email sent |
+| Aasan.pk | WhatsApp/call +92 308 6644502 | Not sent — official email is Cloudflare-obfuscated; direct WhatsApp sending needs browser automation, unavailable without wallet credit. |
 
-1. Start with Aasan.pk, Shopping Jin and Family Choice: their public product/policy information gives us a clear demo script.
-2. Visit each site's current contact page and check for repeated public customer questions on its own public channels. Record the exact post/page URL and date; do not infer that repeated enquiries exist just because a FAQ exists.
-3. Personalize one message per business. Ask whether a short demo would be useful; do not claim the business has a support problem.
-4. If a business responds positively, ask what enquiries repeat most, what information the agent may answer, and which requests must always go to a human.
-5. Do not promise live order lookup, stock availability, CRM/WhatsApp integration, deployment dates, uptime or savings. Those are not in the current prototype.
+Public website included in all eight emails: https://supportpilot-site.vercel.app
 
-## Outreach status
+## Prospect notes and evidence
 
-**No messages have been sent.** This is a researched prospect list only. The next outreach step needs a human-reviewed, personalized message and an approved contact route. Respect non-responses and opt-outs.
+| Priority | Business | Why it may fit | Official contact route |
+|---|---|---|---|
+| 1 | Aasan.pk | Imported skincare, makeup, electronics and mobile accessories; FAQ covers authenticity, delivery, COD, custom sourcing and warranty. | https://aasan.pk/ — WhatsApp/call +92 308 6644502 |
+| 2 | Shopping Jin | Large multi-category catalogue, detailed delivery/returns/warranty support. | help@shoppingjin.pk; +92 311 0412804 |
+| 3 | Family Choice Cosmetics | Fragrance, hair care, skincare, appliances; delivery, tracking and returns information. | orders@familychoice.pk; +92 307 4410110 |
+| 4 | Zelvomart | Lahore lifestyle store with seven categories, FAQ, tracking, shipping and returns. | support@zelvomart.com; +92 300 2026711 |
+| 5 | Cozmetica | Online beauty store; FAQ covers returns, delivery, COD and order tracking. | connect@cozmetica.pk |
+| 6 | Lahore Centre | Electronics/appliance catalogue; FAQ, delivery, COD, stock and returns information. | info@lahorecentre.com; 0333 3633637 |
+| 7 | NOWHERE Pakistan | Skincare store with detailed order, delivery, returns, refunds, stock and wholesale FAQs. | hello@nowhere.com.pk; 0329 0150375 |
+| 8 | Cheez Lo | Multi-category store with FAQ, tracking, shipping, payment and return policy. | support@cheezlo.com; +92 300 0906902 |
+| 9 | CyberMart.pk | Multi-category store with FAQ, returns and nationwide delivery support. | support@cybermart.pk; +92 333 6666679 |
+
+## Next steps
+
+1. Monitor replies and respond individually.
+2. If a business is interested, ask about its most frequent questions, approved information sources and human-escalation rules.
+3. Only then prepare a tailored demo for that business.
+4. Do not promise live order lookup, stock availability, CRM/WhatsApp integration, deployment dates, uptime or savings before those capabilities are implemented and scoped.
+5. Respect non-responses and opt-outs. One polite follow-up only after 4–5 business days.
 
 ## Research limitation
 
-A paid prospect-dataset service was unavailable without wallet credit, so this list was compiled from freely accessible public official websites and local business search results instead. It is a shortlist, not a complete market scan. Contact details and policies can change; verify immediately before contacting.
+The paid prospect-dataset service was unavailable without wallet credit, so the shortlist was compiled from freely accessible official websites and search results. Aasan.pk remains uncontacted because its email is obfuscated and no free direct-message route was available in the connected tools.
