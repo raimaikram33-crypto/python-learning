@@ -3,11 +3,13 @@
 A local-first customer-support demo powered by Ollama and Qwen 2.5. One codebase can be adapted to different businesses by editing a single business profile.
 
 ## Project links
+- Public service website: https://supportpilot-site-raimaikram33-2589.vercel.app
+- Website source: https://github.com/raimaikram33-crypto/python-learning/tree/main/customer-support-agent/site
 - Repository folder: https://github.com/raimaikram33-crypto/python-learning/tree/main/customer-support-agent
 - Main browser app: https://github.com/raimaikram33-crypto/python-learning/blob/main/customer-support-agent/web_app.py
 - Business profile: https://github.com/raimaikram33-crypto/python-learning/blob/main/customer-support-agent/business_config.json
 
-The browser app currently runs locally on the demo computer at `http://127.0.0.1:8000`; this is not a public customer-facing website.
+The public service website is live at https://supportpilot-site-raimaikram33-2589.vercel.app. It explains the service and its current limitations; it is not an interactive agent demo. The browser-based agent prototype still runs locally at `http://127.0.0.1:8000`.
 
 ## Features
 - Business name, type, tagline, currency, products, prices and policies are read from `business_config.json`.
@@ -48,6 +50,7 @@ Never put customer details, passwords, OTPs, payment-card data, API keys or othe
 - `PROSPECTING_PLAYBOOK.md`: how to identify and qualify suitable prospects.
 - `LEAD_TRACKER_TEMPLATE.csv`: starter tracker prefilled with nine Pakistan prospect candidates.
 - `PROSPECTS_PAKISTAN.md`: researched first-prospect shortlist with official contact routes and fit notes.
+- `site/`: public SupportPilot service website. A tailored agent demo is intentionally prepared only after a prospect responds and their workflow is understood.
 - `START_DEMO.ps1`: one-command Windows demo launcher.
 - `tests/`: automated checks for configuration and routing.
 
@@ -62,4 +65,4 @@ python -m unittest discover -s tests -v
 GitHub Actions runs these checks automatically on relevant pushes and pull requests.
 
 ## Limitations before real client use
-This remains a local prototype. It is not publicly hosted and is not connected to live inventory, orders, CRM, payments, email or a human-support ticketing system. The server binds to `127.0.0.1`. Before any real customer deployment, add authentication, deployment security, privacy controls, persistent conversations, monitoring, rate limits and a real human-handoff integration. Validate every client's profile and escalation rules before launch.
+The customer-support agent remains a local prototype. The public website is informational only; it does not host the agent or expose a live demo. The agent is not connected to live inventory, orders, CRM, payments, email or a human-support ticketing system. The server binds to `127.0.0.1`. Before any real customer deployment, add authentication, deployment security, privacy controls, persistent conversations, monitoring, rate limits and a real human-handoff integration. Validate every client's profile and escalation rules before launch.
