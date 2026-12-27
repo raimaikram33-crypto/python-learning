@@ -1,49 +1,35 @@
-# First Client Outreach Kit
+# First-contact templates
 
-## Best-fit businesses
-Prioritize online stores that receive repeated questions about products, prices, delivery, returns and basic policies. Good first niches include fashion, beauty/skincare, accessories, electronics and home products.
+Personalize each message with a genuine observation about the business. Do not send mass, misleading or repetitive messages.
 
-## Short Instagram or LinkedIn message
-Hi [Name], I noticed customers often have questions before buying from online stores—especially about products, pricing, delivery and returns.
+## Instagram / website contact form
+Hi [Name/Team] — I came across [Business] and noticed [specific, genuine observation]. I’m building a customer-support assistant that can answer common product, pricing and delivery-policy questions using information approved by the business, and hand sensitive or order-specific requests to a person.
 
-I'm building a configurable AI customer-support assistant that can answer from a store's approved information and direct sensitive or order-specific questions to a human.
-
-I have a working demo and would be happy to show you how it could be adapted to [Business Name]. Would a short demonstration be useful?
-
-## Email subject
-A customer-support assistant demo for [Business Name]
+I have a short working demo I can show you. Would you be open to a 10-minute walkthrough to see whether it could reduce repetitive enquiries for your team?
 
 ## Email
-Hello [Name],
+Subject: A small idea to reduce repetitive customer enquiries at [Business]
 
-I came across [Business Name] and wanted to share a customer-support assistant I've been developing for online stores.
+Hello [Name/Team],
 
-It can be configured around a store's approved product information, prices, delivery details and return policies. It is designed to avoid guessing when information is missing and to direct order-specific or sensitive requests to a human.
+I noticed [specific, genuine observation about the business]. I’m reaching out because I’ve built a configurable customer-support assistant demo for online businesses. It can answer common questions from approved product and policy information, clarify ambiguous questions, and direct sensitive or order-specific requests to human support.
 
-I have a working demonstration and would be glad to walk you through how it could fit your store. The current demo is a prototype; any live deployment and integrations would be scoped and approved separately.
+If reducing repetitive enquiries is relevant to your team, I’d be glad to show you a short demo and understand your current workflow. There’s no assumption that it will fit every business.
 
-Would you be open to a brief demonstration?
+Would a brief walkthrough be useful?
 
 Regards,
-[Your Name]
+[Your name]
 
-## Follow-up after 3-4 business days
-Hi [Name], just following up on my note about the customer-support assistant demo. If reducing repetitive product and policy questions is relevant to your store, I can show you a short example tailored to your business. No pressure if it isn't a priority right now.
-
-## Personalization rule
-Mention one real product category or a publicly visible customer FAQ from the business. Do not claim the business has poor support, high complaint volume or a specific operational problem unless you have evidence.
+## Follow-up (after 4–5 business days)
+Hello [Name/Team] — just following up on my note about the customer-support assistant demo. If handling repeated product or delivery questions is a priority, I’d be happy to show how the prototype works. If it isn’t relevant right now, no problem.
 
 ## Qualification questions
-1. Which customer questions repeat most often?
-2. Where do customers currently contact you: website, Instagram, WhatsApp or email?
-3. Who should receive questions the assistant cannot safely answer?
-4. Where is the approved source of truth for prices and policies?
-5. Would you want a website chat first, or do you need a channel integration?
-6. What would make a small pilot worthwhile to you?
+- Which questions does your team answer repeatedly?
+- Which channels receive the most enquiries?
+- What information is safe for an assistant to share?
+- Which requests must always go to a person?
+- What system holds current orders and inventory?
+- Who approves the final product information and policies?
 
-## Outreach discipline
-- Start with a small, researched batch and personalize every message.
-- Contact businesses through publicly listed business channels.
-- Respect opt-outs and platform rules; do not scrape private data or spam.
-- Do not promise a price, integration, delivery date or result before scoping it.
-- Track business name, public website/social link, contact channel, date contacted, response and next action.
+Do not promise a flat fee, revenue result, integration, delivery date or service level before requirements are understood and agreed.
