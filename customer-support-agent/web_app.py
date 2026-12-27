@@ -134,7 +134,7 @@ class Handler(BaseHTTPRequestHandler):
             self._send(404, {"error": "Not found."})
 
     def do_POST(self):
-        if self.path != "/chat":
+        if urlsplit(self.path).path != "/chat":
             self._send(404, {"error": "Not found."})
             return
         try:
