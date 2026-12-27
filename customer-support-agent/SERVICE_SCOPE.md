@@ -1,27 +1,19 @@
-# Customer Support Assistant — Pilot Scope
+# Initial service scope — AI customer-support assistant
 
-## What the current prototype demonstrates
-- A branded support page with product cards and a chat interface
-- Business-specific products, prices, descriptions and policies loaded from one profile
-- AI responses grounded in the approved business guide
+## Demonstrated in the current prototype
+- Configurable business name, product catalogue, prices and policy text
+- Browser chat and terminal interfaces
+- Answers generated from the approved business profile
 - Clarification when a price question does not identify a product
-- Human-support routing for order, payment, complaint and sensitive-credential requests
-- A local model option that does not require a paid model API key
+- Human-support routing for selected sensitive and order-specific requests
+- Local model inference through Ollama; no paid AI API subscription required
 
-## What is not included today
-- Public hosting or installation on a client's website
-- Live stock, order, payment, refund or delivery-system access
-- WhatsApp, Instagram, Messenger, email or CRM integrations
-- Automatic ticket creation or staffed escalation notifications
-- Authentication, tenant isolation, production monitoring or production-grade privacy controls
+## Not included yet
+- Public hosting, production authentication or multi-tenant client accounts
+- Live order lookup, stock availability, payment/refund processing
+- CRM, WhatsApp, Instagram, website-widget installation or ticketing integrations
+- Persistent conversation storage, analytics dashboard or service monitoring
+- Guaranteed uptime, response time or business outcomes
 
-## Pilot process
-1. Discovery: understand repeated questions, support channels and escalation needs.
-2. Approved knowledge: collect only public business facts and policies the owner approves.
-3. Configuration: adapt the business profile and branding.
-4. Demonstration: run the documented demo and tests.
-5. Launch planning: separately scope hosting, security, privacy, human handoff and any external integrations.
-6. Acceptance: the business owner signs off on answers, limitations and escalation behavior before real customers use it.
-
-## Commercial boundary
-Do not quote a fixed implementation price until the channels, hosting, integrations, support expectations and data requirements are known. Do not promise a live deployment until those requirements have been scoped and validated.
+## Before a paid live rollout
+Agree a written scope. Confirm hosting, access control, privacy/data retention, integrations, support ownership, testing, acceptance criteria and maintenance. Do not collect customer data until a compliant storage and privacy design is in place.
