@@ -100,6 +100,25 @@ class AgentConfigurationTests(unittest.TestCase):
     def test_normal_product_question_is_not_automatically_handed_off(self):
         self.assertFalse(app.needs_human("Do you sell Test Headphones?"))
 
+    def test_sensitive_request_is_handed_off_without_calling_model(self):
+        original = app.ask_local_model
+        try:
+            app.ask_local_model = lambda *args, **kwargs: self.fail("Model should not be called")
+            answer = app.answer_question("Can I share my OTP?")
+            self.assertIn("human support", answer.lower())
+        finally:
+            app.ask_local_model = original
+
+    def test_ambiguous_price_is_clarified_without_calling_model(self):
+        original = app.ask_local_model
+        try:
+            app.ask_local_model = lambda *args, **kwargs: self.fail("Model should not be called")
+            answer = app.answer_question("What is its price?")
+            self.assertIn("Test Headphones", answer)
+            self.assertIn("Test Mouse", answer)
+        finally:
+            app.ask_local_model = original
+
     def test_storefront_uses_configured_business_and_policies(self):
         page = web_app.render_page()
         self.assertIn("Test Shop", page)
