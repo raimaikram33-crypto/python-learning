@@ -1,0 +1,30 @@
+name: Customer Support Agent Tests
+
+on:
+  push:
+    paths:
+      - "customer-support-agent/**"
+      - ".github/workflows/customer-support-agent-tests.yml"
+  pull_request:
+    paths:
+      - "customer-support-agent/**"
+      - ".github/workflows/customer-support-agent-tests.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: customer-support-agent
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python files
+        run: python -m py_compile app.py web_app.py
+      - name: Run automated tests
+        run: python -m unittest discover -s tests -v
