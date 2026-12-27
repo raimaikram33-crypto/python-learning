@@ -1,31 +1,33 @@
-# Initial Pakistan prospect shortlist — research snapshot
+# Researched Lahore prospect shortlist — 27 December 2026
 
-Research date: 27 December 2026. These are **prospecting candidates**, not confirmed buyers. A public catalogue, FAQ, order tracking and returns page suggest recurring support topics, but do not prove that the business wants an AI assistant. Re-check each official site and personalize the first message before contacting anyone.
+These are **prospects to qualify**, not confirmed buyers. Selection is based on public official-site evidence of an online product catalogue plus FAQs, delivery/returns/order tracking, or customer-support channels. That evidence suggests the assistant's demo topics may be relevant; it does not prove unmet demand or willingness to pay.
 
-| Business | Category / reason to research | Public contact route | Official site |
-|---|---|---|---|
-| Cheez Lo | Multi-category online store; site exposes FAQ, order tracking, shipping and returns. Lahore address listed. | support@cheezlo.com · +92 300 0906902 | https://cheezlo.com/ |
-| GetFirst.pk | Electronics retailer; public FAQ, help centre, order tracking and refund/return policy. | info@getfirst.pk · +92 311 1101338 | https://getfirst.pk/ |
-| Aasan.pk | Imported beauty, skincare and electronics; public WhatsApp and contact page. Lahore location listed. | orders@aasan.pk · +92 308 6644502 | https://aasan.pk/ |
-| CyberMart.pk | Multi-category online retailer; public FAQ, contact and return-policy pages. Lahore address listed. | support@cybermart.pk · +92 333 6666679 | https://www.cybermart.pk/ |
-| Kifayat | Electronics, fashion and home goods; help section, 7-day returns, nationwide delivery and local support. | contact@kifayat.co · 0337 3975015 | https://www.kifayat.co/ |
-| WBM Mart | Broad online catalogue; product reviews, customer FAQs and public support contacts. | support@wbm.com.pk · 0300 0807950 | https://wbm.com.pk/ |
-| RaunaqMart | Skincare and fashion store; FAQ, order tracking, returns and WhatsApp support are visible. | info@raunaqmart.pk · +92 347 8955722 | https://raunaqmart.pk/ |
-| R.M.R Online Store | Smaller online seller with product categories, order tracking, returns and public WhatsApp support. | support@rmronlinestore.com · 0305 9472775 | https://www.rmronlinestore.com/ |
-| SUGI | Beauty and lifestyle ecommerce; public FAQ and customer-care contact. | care@sugi.pk · +92 327 9959986 | https://sugi.pk/ |
+## Highest-priority prospects
 
-## Priority order for a first pilot
-1. **Aasan.pk** — a defined product niche mix, WhatsApp contact and Lahore presence make a tailored demo practical.
-2. **Kifayat** — clear product categories and public help/returns information make the knowledge base straightforward.
-3. **RaunaqMart** — public WhatsApp support and a smaller focused catalogue may make a first conversation easier.
-4. **R.M.R Online Store** — smaller specialist seller with visible customer-care workflow.
-5. **Cheez Lo / GetFirst / CyberMart / WBM / SUGI** — larger or broader catalogues; approach only after checking their support needs and decision-maker route.
+| Priority | Business | Why the demo may fit | Public contact published by business | Official evidence |
+|---|---|---|---|---|
+| 1 | Aasan.pk | Imports skincare, makeup, electronics and mobile accessories; its FAQ covers authenticity, delivery, COD, custom sourcing and warranty. A configurable demo can answer product/policy questions and hand custom orders to staff. | WhatsApp/call: +92 308 6644502; email shown on contact section (verify on site before sending). | https://aasan.pk/ |
+| 2 | Shopping Jin | 5,000+ products, multiple electronics/home/grooming categories, 30-day returns and a detailed FAQ; contact section explicitly lists support call, WhatsApp and email. | help@shoppingjin.pk; +92 311 0412804 (call/WhatsApp). | https://www.shoppingjin.pk/ |
+| 3 | Family Choice Cosmetics | Product catalogue spans fragrance, hair care, skincare, appliances and personal care; site promotes WhatsApp support, tracking, delivery and help. | orders@familychoice.pk; +92 307 4410110. | https://familychoice.pk/ |
+| 4 | Zelvomart | Lahore lifestyle store with seven categories; site explicitly promotes real-person WhatsApp support, FAQs, tracking, shipping and returns. | support@zelvomart.com; WhatsApp +92 300 2026711. | https://www.zelvomart.com/ |
+| 5 | Cozmetica | Lahore-based online beauty store with broad makeup/skincare/haircare catalogue; public FAQ covers returns, delivery, COD and order tracking. | Use the official site's contact page/form; do not guess an email. | https://cozmetica.pk/ |
+| 6 | Lahore Centre | Large electronics/appliance catalogue; official site publishes FAQ, delivery, COD, stock-availability and returns information. | Use official Contact Us page: https://www.lahorecentre.com/pages/contact-us (confirm route before contacting). | https://www.lahorecentre.com/ |
+| 7 | NOWHERE Pakistan | Skincare store with detailed FAQ covering orders, address changes, delivery, returns, refunds, stock and wholesale/retail partnerships. | hello@nowhere.com.pk; 0329 0150375. | https://nowhere.com.pk/pages/faqs |
+| 8 | Cheez Lo | Multi-category online store with catalogue, FAQ, order tracking, shipping, payment and return policy; Lahore address and support contact appear on official homepage. | support@cheezlo.com; +92 300 0906902. | https://cheezlo.com/ |
+| 9 | CyberMart.pk | Multi-category online store; official homepage lists FAQ, contact, returns and nationwide delivery, plus public support contact. | support@cybermart.pk; +92 333 6666679. | https://www.cybermart.pk/ |
 
-Priority is a research hypothesis, not a claim about budget, pain level or willingness to buy.
+## Suggested order for manual qualification
 
-## Before contacting
-- Visit the website and verify the contact page is still current.
-- Look for actual repeated public questions or unanswered comments; record the exact page/post URL and date. Do not assume an FAQ proves unmet demand.
-- Identify one genuine observation for the opening message.
-- Ask for a short demo; do not promise live order lookup, inventory, payments, CRM, WhatsApp integration or guaranteed savings.
-- No outreach has been sent. This file is a research shortlist only.
+1. Start with Aasan.pk, Shopping Jin and Family Choice: their public product/policy information gives us a clear demo script.
+2. Visit each site's current contact page and check for repeated public customer questions on its own public channels. Record the exact post/page URL and date; do not infer that repeated enquiries exist just because a FAQ exists.
+3. Personalize one message per business. Ask whether a short demo would be useful; do not claim the business has a support problem.
+4. If a business responds positively, ask what enquiries repeat most, what information the agent may answer, and which requests must always go to a human.
+5. Do not promise live order lookup, stock availability, CRM/WhatsApp integration, deployment dates, uptime or savings. Those are not in the current prototype.
+
+## Outreach status
+
+**No messages have been sent.** This is a researched prospect list only. The next outreach step needs a human-reviewed, personalized message and an approved contact route. Respect non-responses and opt-outs.
+
+## Research limitation
+
+A paid prospect-dataset service was unavailable without wallet credit, so this list was compiled from freely accessible public official websites and local business search results instead. It is a shortlist, not a complete market scan. Contact details and policies can change; verify immediately before contacting.
